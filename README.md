@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mes tâches
 
 Application web de gestion de tâches personnelles et collaboratives, construite avec React, Express et MySQL. Ce guide explique comment l’installer, la lancer et utiliser ses principales fonctions.
@@ -139,3 +140,6 @@ npm start
 - **L’interface ne répond pas** : vérifiez que `npm run dev` est toujours actif et ouvrez <http://localhost:5173>.
 - **Une modification du serveur ne semble pas prise en compte** : arrêtez puis relancez `npm run dev`. Rechargez l’interface avec `Ctrl+F5`.
 - **Accès administrateur absent** : vérifiez `ADMIN_EMAIL`, redémarrez le serveur, puis déconnectez-vous et reconnectez-vous.
+=======
+# tasks
+>>>>>>> 637858e110086b4571f0c2b54a09ea740fb0bbbb
